@@ -1,6 +1,6 @@
 # 朱洪银
 
-hongyin_zhu@163.com　|　1991　|　北京
+hongyin_zhu@163.com　|　1991.12　|　北京
 
 ## 基本情况
 
